@@ -36,3 +36,5 @@ The materials that you can use to make your valve are the following:<br>
 -Popsicle Sticks<br>
 -Toothpicks<br>
 -Masking Tape<br>
+
+You will have 20 minutes to make and test out the valve, feel free to come up and try it out. 
