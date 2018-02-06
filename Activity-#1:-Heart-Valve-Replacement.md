@@ -4,7 +4,11 @@ As you might know, the heart's function is to cycle and oxygenate blood througho
 
 [[https://github.com/nkhachan/SWE/blob/master/Activity%201:%20Heart%20Valve%20Replacement/cub_heartvalves_lesson01_activity1_heartvisualaid-1.jpg|alt=Other Things]]
 
-Our valves are like flaps, they open when force is put from blood flowing in one direction, and they close to block blood from the other direction. Mono directional valves are incredibly important, and when they are damaged it can indicate various diseases such as:
+Our valves are like flaps, they open when force is put from blood flowing in one direction, and they close to block blood from the other direction. The following animation might give you an idea of what the valve movement looks like. 
+
+[[https://github.com/nkhachan/SWE/blob/master/Activity%201:%20Heart%20Valve%20Replacement/VALVE.GIF|alt=Other Things]]
+
+Mono directional valves are incredibly important, and when they are damaged it can indicate various diseases such as:
 
 **Valve Prolapse**: Damage to the leaflets causes flow in the opposite direction, which can causes the heart to pump faster than it should be. 
 
