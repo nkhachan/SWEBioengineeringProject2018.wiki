@@ -5,10 +5,16 @@ Naturally this method is used when diagnosing disorders with muscles and nerves 
 
 ### Our Materials
 **Arduino** 
+
 A microcontroller that is part of the electronics needed to turn the analog signals into digital numbers. 
 [[https://cdn-shop.adafruit.com/970x728/50-07.jpg|alt=Other Things]]
 
 **EMG Shield** 
+
 The shield, or attachment for the Arduino microcontroller that allows usage of the arduino for this specific purpose. In our case it is important in amplifying the very "small" signals from our body. 
 
-[[https://www.olimex.com/Products/Duino/Shields/SHIELD-EKG-EMG/images/thumbs/310x230/SHIELD-EKG-EMG-01.jpg|alt=stuff]]
+[[https://static.rapidonline.com/catalogueimages/Product/S73-0274P02WL.jpg|alt=stuff]]
+
+**Electrodes** 
+
+[[https://www.olimex.com/Products/Duino/Shields/SHIELD-EKG-EMG-PRO/images/SHIELD-EKG-EMG-PRO.jpg|alt=stuff]]
