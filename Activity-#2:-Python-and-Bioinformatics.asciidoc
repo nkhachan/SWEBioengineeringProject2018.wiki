@@ -1,0 +1,2 @@
+### Background Information
+As we mentioned before, Bioinformatics is the combination between Computer Science and Bioengineering. It is used for computation on large amounts of biological data. The most common form of biological data is genetic information. 
