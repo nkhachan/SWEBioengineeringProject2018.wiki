@@ -17,11 +17,13 @@ The shield, or attachment for the Arduino microcontroller that allows usage of t
 [[https://static.rapidonline.com/catalogueimages/Product/S73-0274P02WL.jpg|alt=stuff]]
 
 **EMG Cables** <br>
+
 These are the wires that we will connect from the shield to the Electrodes. The red and white should be attached across a muscle. The black represents ground or a reference, and is often attached at the tip of your elbow because it has "no signals"
 
 [[https://www.olimex.com/Products/Duino/Shields/SHIELD-EKG-EMG-PRO/images/SHIELD-EKG-EMG-PRO.jpg|alt=stuff]]
 
-**Electrodes**
-These are the pads that allow the sampling of signals.
+**Electrodes**<br>
+
+These are the pads that allow the sampling of signals.<br>
 
 [[https://www.cardiostore.fr/16440-thickbox/lot-de-1000-electrodes-ecg-3m-red-dot-adhesif-conducteur-adultes.jpg|alt=stuff]]
