@@ -9,17 +9,17 @@ Naturally this method is used when diagnosing disorders with muscles and nerves 
 A microcontroller that is part of the electronics needed to turn the analog signals into digital numbers. <br>
 [[https://cdn-shop.adafruit.com/970x728/50-07.jpg|alt=Other Things]]
 
-**EMG Shield** <br>
+**EKG/EMG Shield** <br>
 
 The shield, or attachment for the Arduino microcontroller that allows usage of the arduino for this specific purpose. In our case it is important in amplifying the very "small" signals from our body. <br>
 
 [[https://static.rapidonline.com/catalogueimages/Product/S73-0274P02WL.jpg|alt=stuff]]
 
-**Electrodes** <br>
+**EMG Cables** <br>
 These are the wires that we will connect from the shield to the 
 
 [[https://www.olimex.com/Products/Duino/Shields/SHIELD-EKG-EMG-PRO/images/SHIELD-EKG-EMG-PRO.jpg|alt=stuff]]
 
-**Conductor**
+**Electrodes**
 
 [[https://www.cardiostore.fr/16440-thickbox/lot-de-1000-electrodes-ecg-3m-red-dot-adhesif-conducteur-adultes.jpg|alt=stuff]]
