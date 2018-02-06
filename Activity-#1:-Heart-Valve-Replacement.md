@@ -6,10 +6,13 @@ As you might know, the heart's function is to cycle and oxygenate blood througho
 
 Our valves are like flaps, they open when force is put from blood flowing in one direction, and they close to block blood from the other direction. Mono directional valves are incredibly important, and when they are damaged it can indicate various diseases such as:
 
-Valve Prolapse: Damage to the leaflets causes flow in the opposite direction, which can causes the heart to pump faster than it should be. 
+**Valve Prolapse**: Damage to the leaflets causes flow in the opposite direction, which can causes the heart to pump faster than it should be. 
 
 This is an example of the type of problems that biomedical engineers can face. There are various types of solutions that they have come up with. These are some of the examples of types of replacement valves:
 
-Pure artificial valves : They are made of wire and metal. These type of valves will often cause 
+**Pure artificial valves** : They are made of wire and metal. These type of valves will often cause blood clots and as a result require patients to take blood thinners. 
+
+**Animal tissue valves** : These are made from real animal tissue and don't have the clotting problems that artificial valves have. On the other hand, they are short term and will degrade after about 10 years, and need to be replaced. 
+
 
 
