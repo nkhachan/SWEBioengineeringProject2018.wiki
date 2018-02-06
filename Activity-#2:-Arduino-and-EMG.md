@@ -22,5 +22,6 @@ These are the wires that we will connect from the shield to the Electrodes. The 
 [[https://www.olimex.com/Products/Duino/Shields/SHIELD-EKG-EMG-PRO/images/SHIELD-EKG-EMG-PRO.jpg|alt=stuff]]
 
 **Electrodes**
+These are the pads that allow the sampling of signals.
 
 [[https://www.cardiostore.fr/16440-thickbox/lot-de-1000-electrodes-ecg-3m-red-dot-adhesif-conducteur-adultes.jpg|alt=stuff]]
