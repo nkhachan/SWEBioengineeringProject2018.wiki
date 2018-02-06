@@ -14,5 +14,6 @@ This is an example of the type of problems that biomedical engineers can face. T
 
 **Animal tissue valves** : These are made from real animal tissue and don't have the clotting problems that artificial valves have. On the other hand, they are short term and will degrade after about 10 years, and need to be replaced. 
 
+[[https://github.com/nkhachan/SWE/blob/master/Activity%201:%20Heart%20Valve%20Replacement/cub_heartvalves_lesson01_image2web.jpg|alt=Other Things]]
 
-
+These are examples of valves, the middle one is an example of an artificial valve and the ones on the left and right are human and cow tissue, respectively
