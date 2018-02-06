@@ -28,7 +28,7 @@ These are examples of valves, the middle one is an example of an artificial valv
 Now we are going to try to build "valves". Our "heart" is going to be a cardboard box, and the "blood cells" are marbles. Your object is to ensure that blood cells only move in one direction. We will be testing your valve, by placing it in the passage-way. We will try tilting it in both direction, and measure how well your valves ensure movement in only **one** direction.
 
 The materials that you can use to make your valve are the following:
--Cardboard</br>
+-Cardboard<br>
 -Aluminum foil
 -String
 -Tissue paper
