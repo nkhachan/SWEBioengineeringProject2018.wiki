@@ -37,4 +37,8 @@ The materials that you can use to make your valve are the following:<br>
 -Toothpicks<br>
 -Masking Tape<br>
 
+### The Competition
+
+We will be testing the ratio of marbles that go in the correct direction to the ones that flow back. Whoever has the highest ration will win a prize, aka candy.
+
 You will have 20 minutes to make and test out the valve, feel free to come up and try it out. 
