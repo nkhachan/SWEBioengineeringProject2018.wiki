@@ -8,6 +8,10 @@ Naturally this method is used when diagnosing disorders with muscles and nerves 
 
 **Intramuscular EMG** : This detects signals using needle(s) inserted into the muscle.<br>
 
+### The Activity 
+
+You will be using an Arduino, which is a type of single-board microcontroller. This allows us to convert the signals that your muscles create into numbers that we can plot. We will be putting an additional piece of hardware, called a shield, on the Arduino specifically for reading in muscle signals. 
+
 ### Our Materials
 **Arduino** <br>
 
