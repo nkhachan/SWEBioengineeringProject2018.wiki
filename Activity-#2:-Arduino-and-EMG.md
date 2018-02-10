@@ -12,7 +12,7 @@ Naturally this method is used when diagnosing disorders with muscles and nerves 
 
 You will be using an Arduino, which is a type of single-board microcontroller. This allows us to convert the signals that your muscles create into numbers that we can plot. We will be putting an additional piece of hardware, called a shield, on the Arduino specifically for reading in muscle signals. 
 
-#### Step 1: Gather your materials
+### Step 1: Gather your materials
 Make sure that your bag has all the following materials. The shield should be mounted onto the Arduino.
 
 **Arduino** <br>
@@ -38,3 +38,5 @@ These are the wires that we will connect from the shield to the Electrodes. The 
 These are the pads that allow the sampling of signals.<br>
 
 [[https://www.cardiostore.fr/16440-thickbox/lot-de-1000-electrodes-ecg-3m-red-dot-adhesif-conducteur-adultes.jpg|alt=stuff]]
+
+### Step 2: Open the Arduino 
