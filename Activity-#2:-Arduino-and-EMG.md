@@ -12,7 +12,9 @@ Naturally this method is used when diagnosing disorders with muscles and nerves 
 
 You will be using an Arduino, which is a type of single-board microcontroller. This allows us to convert the signals that your muscles create into numbers that we can plot. We will be putting an additional piece of hardware, called a shield, on the Arduino specifically for reading in muscle signals. 
 
-### Our Materials
+#### Step 1: Gather your materials
+Make sure that your bag has all the following materials. The shield should be mounted onto the Arduino.
+
 **Arduino** <br>
 
 A microcontroller that is part of the electronics needed to turn the analog signals into digital numbers. <br>
