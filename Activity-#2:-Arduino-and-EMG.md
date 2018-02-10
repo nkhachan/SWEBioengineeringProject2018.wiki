@@ -63,4 +63,6 @@ This might be an annoying process, but wait about 10 seconds to be totally safe.
 
 You should see a bunch of numbers scrolling pretty fast. The first column is the actual EMG signal. Put the sticky electrodes onto your arm in the way described in the materials section. Connect the electrodes to the Arduino using the cable. You should see that the numbers get a bit bigger if you flex your muscles. 
 
-Obviously its pretty hard to understand what is going on when all you see are numbers. So now we are going to try plotting it. At this point, click on the Windows button again and find the application "Spyder" 
+Obviously its pretty hard to understand what is going on when all you see are numbers. So now we are going to try plotting it. At this point, click on the Windows button again and find the application "Spyder" Open this application. 
+
+When inside the application, open the File HPLPFilters.py inside the folder for Activity 2. 
