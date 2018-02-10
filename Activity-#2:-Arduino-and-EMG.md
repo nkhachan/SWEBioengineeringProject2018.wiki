@@ -1,4 +1,4 @@
-### Background Information
+## Background Information
 In this activity we will learn a little about EMG, or Electromyography which is used to monitor the electrical activity in your muscles using electrodes. Muscles are controlled by motor neurons which cause the signals that the EMG method detects. <br>
 [[https://backyardbrains.com/experiments/img/flexmuscle2.gif|alt=stuff]]
 
@@ -8,7 +8,7 @@ Naturally this method is used when diagnosing disorders with muscles and nerves 
 
 **Intramuscular EMG** : This detects signals using needle(s) inserted into the muscle.<br>
 
-### The Activity 
+## The Activity 
 
 You will be using an Arduino, which is a type of single-board microcontroller. This allows us to convert the signals that your muscles create into numbers that we can plot. We will be putting an additional piece of hardware, called a shield, on the Arduino specifically for reading in muscle signals. 
 
