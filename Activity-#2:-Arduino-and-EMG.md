@@ -49,3 +49,5 @@ You should get a window that looks like this:
 
 This is called an IDE, or Integrated Development Environment. IDEs are applications that are used for coding. In this case we will be using the C programming language, with some additional functionality for the Arduino hardware. C is a language that is used often when coding onto hardware. 
 
+
+
