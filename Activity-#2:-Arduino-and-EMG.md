@@ -75,4 +75,4 @@ You should see a bunch of numbers scrolling pretty fast. The first column is the
 
 Obviously its pretty hard to understand what is going on when all you see are numbers. So now we are going to try plotting it. At this point, click on the Windows button again and find the application "Spyder" Open this application. 
 
-When inside the application, open the File HPLPFilters.py inside the folder for Activity 2. There are no changes that need to be made to this code.
+When inside the application, open the File HPLPFilters.py inside the folder for Activity 2. There are no changes that need to be made to this code. If you have opened the serial monitor, close it and reupload the code onto the Arduino. After it is uploaded, run the python code in Spyder and fill in any file name. You should see a set of graphs. What can you tell about each of them and does it match what you would expect given what each filter does? Which filters look like they help more?
