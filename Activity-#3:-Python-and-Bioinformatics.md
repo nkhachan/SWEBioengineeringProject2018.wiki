@@ -3,7 +3,4 @@ As we mentioned before, Bioinformatics is the combination between Computer Scien
 
 You might have learned about DNA in your classes, but as a quick overview we are going to talk about the basics. All of our DNA and all living organisms' DNA comprises of long strings of combinations of 4 basic simple molecules that are referred to as nucleotides. The entire human genome consists of about 3 billion nucleotides. We receive one set from our mothers and one from our fathers so each cell has about 6 billion nucleotides. The four nucleotides are:<br>
 
-Adenine<br>
-Cytosine<br>
-Guanine<br>
-Thymine<br>
+[[http://cs.boisestate.edu/~amit/teaching/342/lab/structure_files/DNAnucleotides.gif|alt=meh]]
