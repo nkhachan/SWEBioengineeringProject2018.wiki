@@ -57,4 +57,10 @@ Now you are ready to give the board instructions to read the EMG signals. Click 
 
 [[http://house4u.com.ua/photos/solar-controller/en/arduino-upload.gif|alt=stuff]]
 
+This might be an annoying process, but wait about 10 seconds to be totally safe. After this time open the Serial monitor:
 
+[[https://punchthrough.github.io/bean-docs/_assets/images/guides/features/virtual-serial/sm-button.png|alt=stuff]]
+
+You should see a bunch of numbers scrolling pretty fast. The first column is the actual EMG signal. Put the sticky electrodes onto your arm in the way described in the materials section. Connect the electrodes to the Arduino using the cable. You should see that the numbers get a bit bigger if you flex your muscles. 
+
+Obviously its pretty hard to understand what is going on when all you see are numbers. So now we are going to try plotting it. At this point, click on the Windows button again and find the application "Spyder" 
