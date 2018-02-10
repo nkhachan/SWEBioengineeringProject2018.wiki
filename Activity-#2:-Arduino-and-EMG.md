@@ -18,7 +18,9 @@ As you can imagine, the signals that EMGs work with are incredibly small, and as
 
 **Low Pass Filters** : Filters out high frequencies, and keeps low frequencies
 
-Another type of more sophisticated filter is called the BoxCar filter or Moving Average. This filter is a combination of the Low Pass filter above and some smoothing, or averaging to make the signal less erratic. 
+Another type of more sophisticated filter is called the BoxCar filter or Moving Average. This filter is a combination of the Low Pass filter above and some smoothing, or averaging to make the signal less erratic. The process looks like the following:
+
+[[https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Lissage_sg3_anim.gif/400px-Lissage_sg3_anim.gif|alt=stuff]]
 
 ## The Activity 
 
