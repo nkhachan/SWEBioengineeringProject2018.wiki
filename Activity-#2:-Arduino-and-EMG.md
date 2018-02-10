@@ -53,6 +53,8 @@ Now connect your Arduino to your computer via USB. On the top of the Arduino win
 
 After that is done, click on Tools/Board. The one that is selected should be at the very bottom of the list under the words "Intel Curie Board"
 
+Now you are ready to give the board instructions to read the EMG signals. Click on the upload button to upload onto the Arduino. 
 
+[[http://house4u.com.ua/photos/solar-controller/en/arduino-upload.gif|alt=stuff]]
 
 
