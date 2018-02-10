@@ -10,7 +10,7 @@ Our valves are like flaps, they open when force is put from blood flowing in one
 
 Mono directional valves are incredibly important. The aortic and mitral valves are the easiest to damage. When they are damaged it can indicate various diseases such as:
 
-**Valve Prolapse**: Damage to the leaflets causes flow in the opposite direction, which can causes the heart to pump faster than it should be. 
+**Valve Prolapse**: Damage to the leaflets causes flow in the opposite direction, which can causes the heart to pump faster than it should. 
 
 This is an example of the type of problems that biomedical engineers can face. There are various types of solutions that they have come up with. These are some of the examples of types of replacement valves:
 
