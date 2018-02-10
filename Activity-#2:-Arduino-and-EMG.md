@@ -12,7 +12,7 @@ Naturally this method is used when diagnosing disorders with muscles and nerves 
 
 As you can imagine, the signals that EMGs work with are incredibly small, and as a result they are susceptible to a great deal of noise, or error. In order to reduce some of the error in our signals, we will filter our signal. The first set of filters that we will deal with filter out noises based on frequency. 
 
-[[http://thesoundwave.weebly.com/uploads/2/2/2/2/2222091/6110689.jpg?419|alt=stuff]]
+[[http://thesoundwave.weebly.com/uploads/2/2/2/2/2222091/6110689.jpg|alt=stuff]]
 
 **High Pass Filters** : Filters out low frequencies, and keeps high frequencies
 
