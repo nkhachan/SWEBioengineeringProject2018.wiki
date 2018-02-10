@@ -18,6 +18,8 @@ As you can imagine, the signals that EMGs work with are incredibly small, and as
 
 **Low Pass Filters** : Filters out high frequencies, and keeps low frequencies
 
+Another type of more sophisticated filter is called the BoxCar filter or Moving Average. This filter is a combination of the Low Pass filter above and some smoothing, or averaging to make the signal less erratic. 
+
 ## The Activity 
 
 You will be using an Arduino, which is a type of single-board microcontroller. This allows us to convert the signals that your muscles create into numbers that we can plot. We will be putting an additional piece of hardware, called a shield, on the Arduino specifically for reading in muscle signals. 
@@ -76,3 +78,5 @@ You should see a bunch of numbers scrolling pretty fast. The first column is the
 Obviously its pretty hard to understand what is going on when all you see are numbers. So now we are going to try plotting it. At this point, click on the Windows button again and find the application "Spyder" Open this application. 
 
 When inside the application, open the File HPLPFilters.py inside the folder for Activity 2. There are no changes that need to be made to this code. If you have opened the serial monitor, close it and reupload the code onto the Arduino. After it is uploaded, run the python code in Spyder and fill in any file name. You should see a set of graphs. What can you tell about each of them and does it match what you would expect given what each filter does? Which filters look like they help more?
+
+Try the same with the OtherFilters.py file which has the 
