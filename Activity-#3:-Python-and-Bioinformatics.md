@@ -4,3 +4,5 @@ As we mentioned before, Bioinformatics is the combination between Computer Scien
 You might have learned about DNA in your classes, but as a quick overview we are going to talk about the basics. All of our DNA and all living organisms' DNA comprises of long strings of combinations of 4 basic simple molecules that are referred to as nucleotides. The entire human genome consists of about 3 billion nucleotides. We receive one set from our mothers and one from our fathers so each cell has about 6 billion nucleotides. The four nucleotides are:<br>
 
 [[http://cs.boisestate.edu/~amit/teaching/342/lab/structure_files/DNAnucleotides.gif|alt=meh]]
+
+These four nucleotides are often represented using the four characters A, T, G, and C and we will use this notation as well. Bioinformatics can be boiled down to finding complex patters from long (like 3 billion long) strings of these letters. 
