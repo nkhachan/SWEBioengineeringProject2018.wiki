@@ -8,6 +8,16 @@ Naturally this method is used when diagnosing disorders with muscles and nerves 
 
 **Intramuscular EMG** : This detects signals using needle(s) inserted into the muscle.<br>
 
+## Filtering
+
+As you can imagine, the signals that EMGs work with are incredibly small, and as a result they are susceptible to a great deal of noise, or error. In order to reduce some of the error in our signals, we will filter our signal. The first set of filters that we will deal with filter out noises based on frequency. 
+
+[[http://thesoundwave.weebly.com/uploads/2/2/2/2/2222091/6110689.jpg?419|alt=stuff]]
+
+**High Pass Filters** : Filters out low frequencies, and keeps high frequencies
+
+**Low Pass Filters** : Filters out high frequencies, and keeps low frequencies
+
 ## The Activity 
 
 You will be using an Arduino, which is a type of single-board microcontroller. This allows us to convert the signals that your muscles create into numbers that we can plot. We will be putting an additional piece of hardware, called a shield, on the Arduino specifically for reading in muscle signals. 
