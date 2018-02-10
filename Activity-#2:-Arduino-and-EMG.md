@@ -45,7 +45,7 @@ Go into the following folder : Activity 2:EMG and Arduino/EMG/EMG.ino
 
 You should get a window that looks like this:
 
-[[https://store-images.s-microsoft.com/image/apps.43938.13510798887551775.4304b217-d411-4397-9963-5d891b68d0f8.a00cd6d9-bdda-424c-ab8a-158ce488bdc8?w=472&h=574&q=60|alt=stuff]]
+[[https://blog.arduino.cc/wp-content/uploads/2016/03/before.png|alt=stuff]]
 
 This is called an IDE, or Integrated Development Environment. IDEs are applications that are used for coding. In this case we will be using the C programming language, with some additional functionality for the Arduino hardware. C is a language that is used often when coding onto hardware. 
 
