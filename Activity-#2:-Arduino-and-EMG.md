@@ -40,14 +40,19 @@ These are the pads that allow the sampling of signals.<br>
 [[https://www.cardiostore.fr/16440-thickbox/lot-de-1000-electrodes-ecg-3m-red-dot-adhesif-conducteur-adultes.jpg|alt=stuff]]
  
 ### Step 2: Open the EMG code in the Arduino IDE
-Go into the following folder : Activity 2:EMG and Arduino/EMG/EMG.ino
 
+Go into the following folder : Activity 2:EMG and Arduino/EMG/EMG.ino
 
 You should get a window that looks like this:
 
 [[https://blog.arduino.cc/wp-content/uploads/2016/03/before.png|alt=stuff]]
 
 This is called an IDE, or Integrated Development Environment. IDEs are applications that are used for coding. In this case we will be using the C programming language, with some additional functionality for the Arduino hardware. C is a language that is used often when coding onto hardware. 
+
+Now connect your Arduino to your computer via USB. On the top of the Arduino window click on Tools/Ports. If your arduino is connected you should see a "COM#(Arduino/Genuino 101)" or something like that. Now we need to make sure that our IDE is prepared to communicate with our Arduino. Go to Tools/Board/Boards Manager. In the "Filter your Search" bar type "Intel Curie Boards". Check to see if it is installed, if not please go ahead and install it. 
+
+After that is done, click on Tools/Board. The one that is selected should be at the very bottom of the list under the words "Intel Curie Board"
+
 
 
 
