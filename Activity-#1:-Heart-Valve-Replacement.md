@@ -1,5 +1,5 @@
 
-## Background Information 
+# Background Information 
 As you might know, the heart's function is to cycle and oxygenate blood throughout the body. There is one direction where deoxygenated blood is pumped into the heart to be oxygenated, and then the other direction is this blood leaving the heart and returning to the rest of your body. This process requires that the blood be moved in a specific direction, and for that purpose our heart has 4 valves: aortic valve, the mitral valve, the pulmonary valve and the tricuspid valve.
 
 [[https://github.com/nkhachan/SWE/blob/master/Activity%201:%20Heart%20Valve%20Replacement/cub_heartvalves_lesson01_activity1_heartvisualaid-1.jpg|alt=Other Things]]
@@ -24,7 +24,7 @@ This is an example of the type of problems that biomedical engineers can face. T
 
 These are examples of valves, the middle one is an example of an artificial valve and the ones on the left and right are human and cow tissue, respectively
 
-## The Activity
+# The Activity
 Now we are going to try to build "valves". Our "heart" is going to be a cardboard box, and the "blood cells" are marbles. Your object is to ensure that blood cells only move in one direction. We will be testing your valve, by placing it in the passage-way. We will try tilting it in both direction, and measure how well your valves ensure movement in only **one** direction.
 
 The materials that you can use to make your valve are the following:<br>
@@ -37,7 +37,7 @@ The materials that you can use to make your valve are the following:<br>
 -Toothpicks<br>
 -Masking Tape<br>
 
-### The Competition
+## The Competition
 
 We will be testing the ratio of marbles that go in the correct direction to the ones that flow back. Whoever has the highest ration will win a prize, aka candy.
 
